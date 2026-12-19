@@ -49,7 +49,7 @@ For authorized application security assessments (e.g., verifying SQL query param
 ### 2.3 Public/Private Repository Isolation
 
 To share an agent framework publicly without exposing private infrastructure or dual-use tooling, the repository enforces structural isolation:
-- **Centralized Configuration (`sabrina_config.example.json`):** Hostnames, endpoints, and local model names are read from git-ignored config files and environment variables with `127.0.0.1` / `localhost` defaults.
+- **Centralized Configuration (`agent_config.example.json`):** Hostnames, endpoints, and local model names are read from git-ignored config files and environment variables with `127.0.0.1` / `localhost` defaults.
 - **Boilerplate Data Templates (`*.example.json`):** Runtime caches, blackboards, and state files are git-ignored while schema-compatible templates remain tracked.
 - **Local Extension Hooks (`local_ui/`, `external_models.json`):** Private UI panels and custom model registries are loaded dynamically if present on disk and excluded from version control.
 
