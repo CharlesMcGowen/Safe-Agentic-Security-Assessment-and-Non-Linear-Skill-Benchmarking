@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository contains the research paper for **Rogue Colony** without executable exploit code or payloads.
+This repository contains the research paper on local-model procedural skill validation and non-linear A/B benchmarking without executable exploit code or payloads.
 
 It covers:
 1. **Concurrent Static Safety & Schema Gating (`141` skills):** Parallel validation of `SKILL.md` catalogs for missing metadata, leaked private RFC-1918 IPv4 addresses, host user paths, credential token patterns, and Python AST syntax errors (`135 / 141` passed, `6 / 141` flagged).
